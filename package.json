@@ -23,7 +23,7 @@
     "vue": "catalog:"
   },
   "devDependencies": {
-    "@typescript-eslint/parser": "8.74.0",
+    "@typescript-eslint/parser": "8.75.0",
     "eslint": "10.16.0",
     "eslint-plugin-astro": "1.7.0",
     "gray-matter": "4.0.3",
