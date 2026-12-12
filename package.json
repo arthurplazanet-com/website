@@ -16,7 +16,7 @@
   "dependencies": {
     "@nanostores/vue": "1.1.0",
     "@astrojs/mdx": "7.0.8",
-    "@astrojs/vue": "7.1.6",
+    "@astrojs/vue": "7.1.7",
     "@use-compose/ui": "1.2.0",
     "astro": "7.4.14",
     "nanostores": "1.5.5",
