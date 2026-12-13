@@ -18,7 +18,7 @@
     "@astrojs/mdx": "7.0.8",
     "@astrojs/vue": "7.1.7",
     "@use-compose/ui": "1.2.0",
-    "astro": "7.4.14",
+    "astro": "7.5.1",
     "nanostores": "1.5.5",
     "vue": "catalog:"
   },
