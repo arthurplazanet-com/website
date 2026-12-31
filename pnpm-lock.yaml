@@ -76,8 +76,8 @@ importers:
         specifier: 40.0.0
         version: 40.0.0(stylelint@17.16.0(supports-color@10.2.2)(typescript@5.9.3))
       unified:
-        specifier: 11.0.5
-        version: 11.0.5
+        specifier: 11.0.6
+        version: 11.0.6
 
 packages:
 
@@ -3212,8 +3212,8 @@ packages:
     resolution: {integrity: sha512-wH590V9VNgYH9g3lH9wWjTrUoKsjLF6sGLjhR4sH1LWpLmCOH0Zf7PukhDA8BiS7KHe4oPNkcTHqYkj7SOGUOw==}
     engines: {node: '>=20'}
 
-  unified@11.0.5:
-    resolution: {integrity: sha512-xKvGhPWw3k84Qjh8bI3ZeJjqnyadK+GEFtazSfZv/rKeTkTjOJho6mFqh2SM96iIcZokxiOpg78GazTSg8+KHA==}
+  unified@11.0.6:
+    resolution: {integrity: sha512-lOd0yuWW8+Z9XBZBARv6Oy2ShiE6vno8aGMpDHZpoaTaaWlX1DvtkaE8y3bgxmeZQ4RBPMpN5vLNFvyO60MaaQ==}
 
   unifont@1.1.0:
     resolution: {integrity: sha512-fWARrC4E8FNwJWtoWTPiJl8+xWkTaGS7FzZtBXePKe1bVg2gpNF8xVK09565lS+HznP6fWCX0l4KRg0uexD5AA==}
@@ -3591,7 +3591,7 @@ snapshots:
       retext-smartypants: 6.2.0
       shiki: 4.2.0
       smol-toml: 1.6.1
-      unified: 11.0.5
+      unified: 11.0.6
 
   '@astrojs/internal-helpers@0.14.0':
     dependencies:
@@ -3601,7 +3601,7 @@ snapshots:
       retext-smartypants: 6.2.0
       shiki: 4.6.0
       smol-toml: 1.9.1
-      unified: 11.0.5
+      unified: 11.0.6
       yaml: 2.9.1
 
   '@astrojs/internal-helpers@0.14.1':
@@ -3612,7 +3612,7 @@ snapshots:
       retext-smartypants: 6.2.0
       shiki: 4.6.1
       smol-toml: 1.9.1
-      unified: 11.0.5
+      unified: 11.0.6
       yaml: 2.9.1
 
   '@astrojs/markdown-remark@7.2.4(supports-color@10.2.2)':
@@ -3629,7 +3629,7 @@ snapshots:
       remark-parse: 11.0.0(supports-color@10.2.2)
       remark-rehype: 11.1.2
       remark-smartypants: 3.0.2
-      unified: 11.0.5
+      unified: 11.0.6
       unist-util-remove-position: 5.0.0
       unist-util-visit: 5.1.0
       unist-util-visit-parents: 6.0.2
@@ -4455,7 +4455,7 @@ snapshots:
       remark-parse: 11.0.0(supports-color@10.2.2)
       remark-rehype: 11.1.2
       source-map: 0.7.6
-      unified: 11.0.5
+      unified: 11.0.6
       unist-util-position-from-estree: 2.0.0
       unist-util-stringify-position: 4.0.0
       unist-util-visit: 5.1.0
@@ -6773,20 +6773,20 @@ snapshots:
       estree-util-to-js: 2.0.0
       recma-parse: 1.0.0
       recma-stringify: 1.0.0
-      unified: 11.0.5
+      unified: 11.0.6
 
   recma-parse@1.0.0:
     dependencies:
       '@types/estree': 1.0.9
       esast-util-from-js: 2.0.1
-      unified: 11.0.5
+      unified: 11.0.6
       vfile: 6.0.3
 
   recma-stringify@1.0.0:
     dependencies:
       '@types/estree': 1.0.9
       estree-util-to-js: 2.0.0
-      unified: 11.0.5
+      unified: 11.0.6
       vfile: 6.0.3
 
   regex-recursion@6.0.2:
@@ -6817,7 +6817,7 @@ snapshots:
     dependencies:
       '@types/hast': 3.0.4
       hast-util-to-html: 9.0.5
-      unified: 11.0.5
+      unified: 11.0.6
 
   remark-gfm@4.0.1(supports-color@10.2.2):
     dependencies:
@@ -6826,7 +6826,7 @@ snapshots:
       micromark-extension-gfm: 3.0.0
       remark-parse: 11.0.0(supports-color@10.2.2)
       remark-stringify: 11.0.0
-      unified: 11.0.5
+      unified: 11.0.6
     transitivePeerDependencies:
       - supports-color
 
@@ -6842,7 +6842,7 @@ snapshots:
       '@types/mdast': 4.0.4
       mdast-util-from-markdown: 2.0.3(supports-color@10.2.2)
       micromark-util-types: 2.0.2
-      unified: 11.0.5
+      unified: 11.0.6
     transitivePeerDependencies:
       - supports-color
 
@@ -6851,21 +6851,21 @@ snapshots:
       '@types/hast': 3.0.4
       '@types/mdast': 4.0.4
       mdast-util-to-hast: 13.2.1
-      unified: 11.0.5
+      unified: 11.0.6
       vfile: 6.0.3
 
   remark-smartypants@3.0.2:
     dependencies:
       retext: 9.0.0
       retext-smartypants: 6.2.0
-      unified: 11.0.5
+      unified: 11.0.6
       unist-util-visit: 5.1.0
 
   remark-stringify@11.0.0:
     dependencies:
       '@types/mdast': 4.0.4
       mdast-util-to-markdown: 2.1.2
-      unified: 11.0.5
+      unified: 11.0.6
 
   require-from-string@2.0.2: {}
 
@@ -6877,7 +6877,7 @@ snapshots:
     dependencies:
       '@types/nlcst': 2.0.3
       parse-latin: 7.0.0
-      unified: 11.0.5
+      unified: 11.0.6
 
   retext-smartypants@6.2.0:
     dependencies:
@@ -6889,14 +6889,14 @@ snapshots:
     dependencies:
       '@types/nlcst': 2.0.3
       nlcst-to-string: 4.0.0
-      unified: 11.0.5
+      unified: 11.0.6
 
   retext@9.0.0:
     dependencies:
       '@types/nlcst': 2.0.3
       retext-latin: 4.0.0
       retext-stringify: 4.0.0
-      unified: 11.0.5
+      unified: 11.0.6
 
   reusify@1.1.0: {}
 
@@ -7277,7 +7277,7 @@ snapshots:
 
   unicorn-magic@0.4.0: {}
 
-  unified@11.0.5:
+  unified@11.0.6:
     dependencies:
       '@types/unist': 3.0.3
       bail: 2.0.2
